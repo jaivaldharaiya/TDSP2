@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-multipart
+openai
+pandas
+matplotlib
+scipy # For correlation/regression
+beautifulsoup4
+requests
+lxml # Often needed by pandas.read_html
+duckdb
+pyarrow # For parquet support
+python-dotenv 
